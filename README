@@ -1,0 +1,3 @@
+compile with 
+gcc splash-progress.c $(pkg-config --cflags --libs libdrm) -o splash-progress
+
